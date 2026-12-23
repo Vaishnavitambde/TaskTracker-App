@@ -82,6 +82,3 @@ The Android APK is generated using Expo Application Services (EAS Build).
 
 GitHub: https://github.com/Vaishnavitambde
 
-## License
-
-This project is available under the MIT License.
